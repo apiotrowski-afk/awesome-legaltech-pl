@@ -46,7 +46,7 @@ W polskim prawie najwięcej wartości siedzi w 🟡 i 🔵, czyli w otwartych da
 - [CBOSA](https://orzeczenia.nsa.gov.pl) - 🔵 Gromadzi orzeczenia Naczelnego Sądu Administracyjnego i wojewódzkich sądów administracyjnych.
 - [Orzeczenia KIO](https://orzeczenia.uzp.gov.pl) - 🔵 Udostępnia wyroki Krajowej Izby Odwoławczej w sprawach zamówień publicznych.
 - [EUREKA](https://eureka.mf.gov.pl) - 🔵 Zbiera interpretacje i informacje podatkowe Ministerstwa Finansów.
-- [Rejestr klauzul niedozwolonych UOKiK](https://rejestr.uokik.gov.pl) - 🟡 Zawiera archiwalne wyroki SOKiK w wersji zanonimizowanej. Status prawny rejestru zmienił się w 2026 roku, więc sprawdź go, zanim się na niego powołasz.
+- [Rejestr klauzul niedozwolonych UOKiK](https://rejestr.uokik.gov.pl) - 🟡 Zawiera archiwalne wyroki SOKiK w wersji zanonimizowanej. Według UOKiK stary rejestr miał istnieć do 2026 roku, a potem mieć głównie charakter historyczny; od 17 kwietnia 2016 roku klauzule za niedozwolone uznaje Prezes UOKiK w decyzjach. Sprawdź status rejestru, zanim się na niego powołasz.
 
 ### Akty prawne jako dane
 
@@ -112,6 +112,7 @@ W polskim prawie najwięcej wartości siedzi w 🟡 i 🔵, czyli w otwartych da
 - [Gruda-Piotr/cbosa-pwa](https://github.com/Gruda-Piotr/cbosa-pwa) - ⚪ Aplikacja PWA do orzeczeń NSA i WSA z CBOSA. Baza nie ma API, więc GitHub Actions codziennie pobiera najnowsze orzeczenia do plików JSON, a aplikacja pokazuje je razem z 57 katalogami tematycznymi według symboli 601–660 i pozwala zapisać orzeczenie do czytania offline. Autor zastrzega wszelkie prawa, a kod udostępnia do wglądu i testów.
 - [jmatyja/legal-ai-claude-plugin](https://github.com/jmatyja/legal-ai-claude-plugin) - 🟣 Wtyczka do Claude nad usługą Legal AI: zdalny serwer MCP z logowaniem i skill, przez które model sięga po przepisy, orzeczenia i interpretacje podatkowe, a wynik pracy zapisuje w sprawie na koncie kancelarii. Kod wtyczki jest na MIT, ale korzystanie wymaga planu Legal AI obejmującego konektor.
 - [1qwert1/vahiro-open-plugin](https://github.com/1qwert1/vahiro-open-plugin) - 🟣 Wtyczka do Claude Code i Grok Build nad usługą Vahiro: akty z Dziennika Ustaw, Monitora Polskiego i EUR-Lex w brzmieniu na wskazany dzień, orzeczenia SN, sądów administracyjnych, TK, sądów powszechnych, KIO i TSUE, decyzje Prezesa UODO oraz interpretacje podatkowe Dyrektora KIS i Ministra Finansów, interpretacje ZUS i stanowiska Głównego Inspektora Pracy. Kod jest na MIT, a narzędzia wymagają planu, z pierwszymi siedmioma dniami bez opłaty.
+- [Subaro](https://subaro.pl/asystent) - 🟡 Zdalny serwer MCP dla Claude i ChatGPT, który sprawdza przepis w bazie Dziennika Ustaw, zanim asystent go zacytuje, i wyszukuje orzeczenia SAOS i KIO. Według strony baza liczy 66 816 publikacji i ponad 575 tys. orzeczeń. Dostęp jest bezpłatny po podaniu e-maila, z którego powstaje osobisty klucz. Kod jest zamknięty, a baza, jak zastrzega strona, nie jest źródłem urzędowym, a część starszych aktów pochodzi z rozpoznawania tekstu skanów.
 
 ### Standardy i formaty
 
